@@ -1,0 +1,31 @@
+.member-dashboard,
+.member-dashboard main {
+  min-width: 0;
+  width: 100%;
+}
+
+.member-dashboard main .overflow-x-auto {
+  max-width: 100%;
+  overscroll-behavior-x: contain;
+}
+
+@media (max-width: 767px) {
+  .member-dashboard main :is(
+    h1, h2, h3, h4, h5, h6, p, li, label, td, th, dt, dd,
+    a:not([class*="truncate"]),
+    button:not([class*="w-full"]),
+    span:not([class*="truncate"])
+  ) {
+    min-width: 0 !important;
+  }
+
+  .member-dashboard main .grid[class~="sm:grid-cols-2"][class~="xl:grid-cols-4"] {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 479px) {
+  .member-dashboard main .grid[class~="sm:grid-cols-2"][class~="xl:grid-cols-4"] {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+}
