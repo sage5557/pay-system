@@ -106,3 +106,121 @@
     padding-right: 0.75rem;
   }
 }
+
+/* Final mobile pass for Member dashboard surfaces only. */
+@media (max-width: 767px) {
+  .member-dashboard {
+    overflow-x: hidden;
+  }
+
+  .member-dashboard header {
+    position: sticky;
+    width: 100%;
+  }
+
+  .member-dashboard header > * {
+    min-width: 0;
+  }
+
+  .member-dashboard header [class*="ml-auto"] {
+    flex-shrink: 0;
+  }
+
+  .member-dashboard main {
+    overflow-x: hidden;
+  }
+
+  .member-dashboard main [class*="flex-wrap"] {
+    flex-wrap: wrap;
+  }
+
+  .member-dashboard main [class*="rounded-2xl"],
+  .member-dashboard main [class*="rounded-xl"] {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .member-dashboard main [class*="rounded-2xl"] > *,
+  .member-dashboard main [class*="rounded-xl"] > * {
+    min-width: 0;
+  }
+
+  .member-dashboard main [class*="font-display"][class*="text-"] {
+    overflow-wrap: anywhere;
+  }
+
+  .member-dashboard main [class*="tabular-nums"] {
+    white-space: nowrap;
+  }
+
+  .member-dashboard main [class*="overflow-x-auto"] {
+    position: relative;
+    width: 100%;
+    max-width: 100%;
+    contain: inline-size;
+  }
+
+  .member-dashboard main table {
+    min-width: max-content;
+  }
+
+  .member-dashboard main table th,
+  .member-dashboard main table td {
+    white-space: nowrap;
+  }
+
+  .member-dashboard main table th:last-child,
+  .member-dashboard main table td:last-child {
+    padding-right: 0.25rem;
+  }
+
+  .member-dashboard main img,
+  .member-dashboard main svg {
+    max-width: 100%;
+  }
+
+  .member-dashboard main form,
+  .member-dashboard main form > *,
+  .member-dashboard main input,
+  .member-dashboard main select,
+  .member-dashboard main textarea {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 479px) {
+  .member-dashboard main [class*="flex"][class*="justify-between"] {
+    row-gap: 0.5rem;
+  }
+
+  .member-dashboard main [class*="text-3xl"],
+  .member-dashboard main [class*="text-2xl"] {
+    overflow-wrap: anywhere;
+  }
+
+  .member-dashboard main [class*="gap-4"],
+  .member-dashboard main [class*="gap-5"] {
+    gap: 0.75rem !important;
+  }
+
+  .member-dashboard main [class*="sm:grid-cols"],
+  .member-dashboard main [class*="lg:grid-cols"],
+  .member-dashboard main [class*="xl:grid-cols"],
+  .member-dashboard main [class*="grid-cols-2"],
+  .member-dashboard main [class*="grid-cols-3"],
+  .member-dashboard main [class*="grid-cols-4"] {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  .member-dashboard main [class*="col-span-"] {
+    grid-column: 1 / -1 !important;
+  }
+
+  .member-dashboard main [class*="p-4"],
+  .member-dashboard main [class*="p-5"],
+  .member-dashboard main [class*="p-6"] {
+    padding: 0.75rem !important;
+  }
+}
