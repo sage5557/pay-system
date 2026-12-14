@@ -1,310 +1,12 @@
-.member-dashboard,
-.member-dashboard main {
-  min-width: 0;
-  width: 100%;
-}
+/* Mobile layout fixes for the member dashboard only.
+   Keep card widths natural; only the actual dashboard columns/cards are constrained. */
 
-.member-dashboard main .overflow-x-auto {
-  max-width: 100%;
-  overscroll-behavior-x: contain;
-}
-
-@media (max-width: 767px) {
-  .member-dashboard,
-  .member-dashboard > div,
-  .member-dashboard main,
-  .member-dashboard section,
-  .member-dashboard article {
-    min-width: 0;
-    max-width: 100%;
-  }
-
-  .member-dashboard header {
-    height: 64px;
-    gap: 0.5rem;
-    padding-left: max(0.75rem, env(safe-area-inset-left));
-    padding-right: max(0.75rem, env(safe-area-inset-right));
-  }
-
-  .member-dashboard header button {
-    min-height: 44px;
-  }
-
-  .member-dashboard main {
-    width: 100%;
-    max-width: 100%;
-    padding: 1rem 0.75rem 1.5rem;
-  }
-
-  .member-dashboard main > div:first-child {
-    margin-bottom: 1rem;
-  }
-
-  .member-dashboard main :is(
-    h1, h2, h3, h4, h5, h6, p, li, label, td, th, dt, dd,
-    a:not([class*="truncate"]),
-    button:not([class*="w-full"]),
-    span:not([class*="truncate"])
-  ) {
-    min-width: 0 !important;
-  }
-
-  .member-dashboard main [class*="flex-row"] {
-    flex-wrap: wrap;
-  }
-
-  .member-dashboard main .grid[class~="sm:grid-cols-2"][class~="xl:grid-cols-4"] {
-    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-  }
-
-  .member-dashboard main [class*="rounded-2xl"][class*="border"] {
-    max-width: 100%;
-  }
-
-  .member-dashboard main table {
-    table-layout: auto;
-  }
-
-  .member-dashboard main .overflow-x-auto,
-  .member-dashboard main [role="region"][aria-label="Data table"] {
-    width: 100%;
-    max-width: 100%;
-    overflow-x: auto;
-    overscroll-behavior-inline: contain;
-  }
-}
-
-@media (max-width: 479px) {
-  .member-dashboard header {
-    height: 60px;
-  }
-
-  .member-dashboard main {
-    padding: 0.875rem 0.625rem 1.25rem;
-  }
-
-  .member-dashboard main .grid[class~="sm:grid-cols-2"][class~="xl:grid-cols-4"] {
-    grid-template-columns: minmax(0, 1fr) !important;
-  }
-
-  .member-dashboard main .grid {
-    grid-template-columns: minmax(0, 1fr) !important;
-  }
-
-  .member-dashboard main [class*="xl:grid-cols"],
-  .member-dashboard main [class*="lg:grid-cols"] {
-    grid-template-columns: minmax(0, 1fr) !important;
-  }
-
-  .member-dashboard main [class*="rounded-2xl"] {
-    padding: 0.75rem !important;
-  }
-
-  .member-dashboard main [class*="px-4"],
-  .member-dashboard main [class*="px-6"] {
-    padding-left: 0.75rem;
-    padding-right: 0.75rem;
-  }
-}
-
-/* Final mobile pass for Member dashboard surfaces only. */
-@media (max-width: 767px) {
-  .member-dashboard {
-    overflow-x: hidden;
-    width: 100%;
-  }
-
-  .member-dashboard > div {
-    width: 100%;
-    max-width: 100%;
-    padding-left: 0 !important;
-  }
-
-  .member-dashboard main {
-    width: 100%;
-    max-width: 100%;
-    margin-left: 0;
-    margin-right: 0;
-  }
-
-  .member-dashboard header {
-    width: 100%;
-    max-width: 100%;
-    height: 64px;
-  }
-
-  .member-dashboard header > button:first-child {
-    display: inline-flex !important;
-    flex: 0 0 44px;
-    width: 44px;
-    height: 44px;
-    align-items: center;
-    justify-content: center;
-  }
-
-  .member-dashboard header > div:last-child {
-    min-width: 0;
-    margin-left: auto;
-  }
-
-  .member-dashboard main > div:first-child {
-    width: 100%;
-    max-width: 100%;
-  }
-
-  .member-dashboard main > div:first-child > div {
-    max-width: 100%;
-  }
-
-  .member-dashboard main > div:first-child > div:first-child {
-    width: 100%;
-  }
-
-  .member-dashboard main > div:first-child > div:last-child {
-    width: 100%;
-  }
-
-  .member-dashboard main > div:first-child > div:last-child > button {
-    width: min(100%, 220px);
-  }
-
-  .member-dashboard [class*="sm:grid-cols-2"] {
-    grid-template-columns: 1fr !important;
-  }
-
-  .member-dashboard [class*="xl:grid-cols-4"] {
-    grid-template-columns: 1fr !important;
-  }
-
-  .member-dashboard main [class*="rounded-2xl"],
-  .member-dashboard main [class*="rounded-xl"] {
-    width: 100%;
-    max-width: 100%;
-  }
-
-  .member-dashboard header {
-    position: sticky;
-    width: 100%;
-  }
-
-  .member-dashboard header > * {
-    min-width: 0;
-  }
-
-  .member-dashboard header [class*="ml-auto"] {
-    flex-shrink: 0;
-  }
-
-  .member-dashboard main {
-    overflow-x: hidden;
-  }
-
-  .member-dashboard main [class*="flex-wrap"] {
-    flex-wrap: wrap;
-  }
-
-  .member-dashboard main [class*="rounded-2xl"],
-  .member-dashboard main [class*="rounded-xl"] {
-    min-width: 0;
-    max-width: 100%;
-  }
-
-  .member-dashboard main [class*="rounded-2xl"] > *,
-  .member-dashboard main [class*="rounded-xl"] > * {
-    min-width: 0;
-  }
-
-  .member-dashboard main [class*="font-display"][class*="text-"] {
-    overflow-wrap: anywhere;
-  }
-
-  .member-dashboard main [class*="tabular-nums"] {
-    white-space: nowrap;
-  }
-
-  .member-dashboard main [class*="overflow-x-auto"] {
-    position: relative;
-    width: 100%;
-    max-width: 100%;
-    contain: inline-size;
-  }
-
-  .member-dashboard main table {
-    min-width: max-content;
-  }
-
-  .member-dashboard main table th,
-  .member-dashboard main table td {
-    white-space: nowrap;
-  }
-
-  .member-dashboard main table th:last-child,
-  .member-dashboard main table td:last-child {
-    padding-right: 0.25rem;
-  }
-
-  .member-dashboard main img,
-  .member-dashboard main svg {
-    max-width: 100%;
-  }
-
-  .member-dashboard main form,
-  .member-dashboard main form > *,
-  .member-dashboard main input,
-  .member-dashboard main select,
-  .member-dashboard main textarea {
-    width: 100%;
-    min-width: 0;
-    max-width: 100%;
-  }
-}
-
-@media (max-width: 479px) {
-  .member-dashboard main [class*="flex"][class*="justify-between"] {
-    row-gap: 0.5rem;
-  }
-
-  .member-dashboard main [class*="text-3xl"],
-  .member-dashboard main [class*="text-2xl"] {
-    overflow-wrap: anywhere;
-  }
-
-  .member-dashboard main [class*="gap-4"],
-  .member-dashboard main [class*="gap-5"] {
-    gap: 0.75rem !important;
-  }
-
-  .member-dashboard main [class*="sm:grid-cols"],
-  .member-dashboard main [class*="lg:grid-cols"],
-  .member-dashboard main [class*="xl:grid-cols"],
-  .member-dashboard main [class*="grid-cols-2"],
-  .member-dashboard main [class*="grid-cols-3"],
-  .member-dashboard main [class*="grid-cols-4"] {
-    grid-template-columns: minmax(0, 1fr) !important;
-  }
-
-  .member-dashboard main [class*="col-span-"] {
-    grid-column: 1 / -1 !important;
-  }
-
-  .member-dashboard main [class*="p-4"],
-  .member-dashboard main [class*="p-5"],
-  .member-dashboard main [class*="p-6"] {
-    padding: 0.75rem !important;
-  }
-}
-
-
-/* Member dashboard mobile layout refinement — scoped to member accounts only. */
 .member-dashboard,
 .member-dashboard > div,
 .member-dashboard main,
 .member-dashboard main > *,
 .member-dashboard main section,
-.member-dashboard main article,
-.member-dashboard main form,
-.member-dashboard main [class*="grid"],
-.member-dashboard main [class*="flex"] {
+.member-dashboard main article {
   box-sizing: border-box;
   min-width: 0;
 }
@@ -319,45 +21,82 @@
   .member-dashboard > div {
     width: 100%;
     max-width: 100%;
+    min-width: 0;
     padding-left: 0 !important;
   }
 
   .member-dashboard header {
+    box-sizing: border-box;
     display: flex;
-    min-height: 60px;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
     height: auto;
+    min-height: 60px;
     gap: 0.5rem;
     padding: 0.5rem 0.75rem;
   }
 
   .member-dashboard header > button:first-child {
+    display: inline-flex !important;
     flex: 0 0 44px;
     width: 44px;
     min-width: 44px;
     min-height: 44px;
+    align-items: center;
+    justify-content: center;
   }
 
   .member-dashboard header > div:last-child {
     min-width: 0;
     max-width: calc(100% - 52px);
+    margin-left: auto;
+    flex-shrink: 0;
   }
 
   .member-dashboard main {
+    box-sizing: border-box;
     width: 100%;
     max-width: 100%;
+    min-width: 0;
+    margin: 0;
     padding: 1rem 0.875rem 1.5rem;
+    overflow: visible;
   }
 
-  .member-dashboard main,
-  .member-dashboard main * {
-    writing-mode: horizontal-tb;
+  .member-dashboard main > div:first-child {
+    box-sizing: border-box;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 0.875rem;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
   }
 
-  .member-dashboard main :is(h1,h2,h3,h4,h5,h6,p,li,label,dt,dd,a,button,span,td,th) {
+  .member-dashboard main > div:first-child > div {
     min-width: 0;
     max-width: 100%;
-    overflow-wrap: break-word;
-    word-break: normal;
+  }
+
+  .member-dashboard main > div:first-child > div:first-child {
+    flex: 1 1 240px;
+    align-items: center;
+  }
+
+  .member-dashboard main > div:first-child > div:first-child > div:last-child {
+    min-width: 0;
+  }
+
+  .member-dashboard main > div:first-child > div:last-child {
+    display: flex;
+    flex: 0 1 auto;
+    flex-wrap: wrap;
+    width: auto;
+    max-width: 100%;
+    gap: 0.5rem;
   }
 
   .member-dashboard main [class*="grid-cols-"] {
@@ -368,8 +107,13 @@
     grid-column: auto / span 1 !important;
   }
 
-  .member-dashboard main [class*="overflow-x-auto"],
-  .member-dashboard main [role="region"][aria-label*="table" i] {
+  .member-dashboard main :is(h1,h2,h3,h4,h5,h6,p,li,label,dt,dd,a,span,button,td,th) {
+    min-width: 0;
+    word-break: normal;
+    overflow-wrap: break-word;
+  }
+
+  .member-dashboard main [class*="overflow-x-auto"] {
     display: block;
     width: 100%;
     max-width: 100%;
@@ -386,24 +130,24 @@
     table-layout: auto;
   }
 
+  .member-dashboard main table th,
+  .member-dashboard main table td {
+    white-space: nowrap;
+  }
+
   .member-dashboard main input,
   .member-dashboard main select,
   .member-dashboard main textarea {
+    box-sizing: border-box;
     width: 100%;
     min-width: 0;
     max-width: 100%;
     font-size: 16px;
   }
 
-  .member-dashboard main button,
-  .member-dashboard main a[role="button"] {
-    min-height: 40px;
+  .member-dashboard main img {
     max-width: 100%;
-  }
-
-  .member-dashboard main img,
-  .member-dashboard main svg {
-    max-width: 100%;
+    height: auto;
   }
 }
 
@@ -417,27 +161,27 @@
     padding: 0.875rem 0.625rem 1.25rem;
   }
 
-  .member-dashboard main [class*="grid-cols-"],
-  .member-dashboard main [class*="grid-cols-"] > * {
+  .member-dashboard main > div:first-child > div:first-child {
+    flex-basis: 100%;
+  }
+
+  .member-dashboard main > div:first-child > div:last-child {
+    flex: 1 1 100%;
+    width: 100%;
+  }
+
+  .member-dashboard main > div:first-child > div:last-child > button {
+    flex: 1 1 auto;
+    width: auto;
+    max-width: 100%;
+  }
+
+  .member-dashboard main [class*="grid-cols-"] {
     grid-template-columns: minmax(0, 1fr) !important;
   }
 
   .member-dashboard main [class*="col-span-"] {
     grid-column: 1 / -1 !important;
-  }
-
-  .member-dashboard main [class*="rounded-2xl"],
-  .member-dashboard main [class*="rounded-xl"] {
-    min-width: 0;
-    max-width: 100%;
-  }
-
-  .member-dashboard main [class*="flex-row"] {
-    flex-wrap: wrap;
-  }
-
-  .member-dashboard main [class*="justify-between"] {
-    row-gap: 0.625rem;
   }
 
   .member-dashboard main [class*="text-4xl"],
@@ -452,8 +196,17 @@
     white-space: nowrap;
   }
 
-  .member-dashboard main button,
-  .member-dashboard main a[role="button"] {
-    min-height: 44px;
+  .member-dashboard main [class*="flex-row"] {
+    flex-wrap: wrap;
+  }
+
+  .member-dashboard main [class*="justify-between"] {
+    row-gap: 0.625rem;
+  }
+
+  .member-dashboard main [class*="rounded-2xl"][class*="border"] {
+    box-sizing: border-box;
+    max-width: 100%;
+    min-width: 0;
   }
 }
