@@ -818,7 +818,92 @@ end`};t.events.push(["putFont",function(a){(function(s){var o=s.font,l=s.out,A=s
     .total{font-size:17px;font-weight:bold;color:#0B0F0C}
     footer{margin-top:40px;padding-top:14px;border-top:1px solid #e2e8f0;color:#64748b;font-size:11px}
     @media print{body{padding:0}}
-  </style><link rel="stylesheet" href="./member-dashboard-responsive.css?v=mobile-4" />  </head><body>
+  </style><link rel="stylesheet" href="./member-dashboard-responsive.css?v=mobile-5" /><style id="member-mobile-inline">
+@media (max-width: 767px) {
+  html, body, #root { max-width: 100%; overflow-x: hidden; }
+  .member-dashboard {
+    position: relative !important;
+    left: 0 !important;
+    right: auto !important;
+    transform: none !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-left: 0 !important;
+    overflow-x: hidden !important;
+  }
+  .member-dashboard > div {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-left: 0 !important;
+    padding-left: 0 !important;
+  }
+  .member-dashboard header {
+    position: sticky !important;
+    left: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    padding-inline: 0.75rem !important;
+  }
+  .member-dashboard header > button:first-child {
+    order: -1;
+    display: inline-flex !important;
+    flex: 0 0 44px !important;
+    width: 44px !important;
+  }
+  .member-dashboard header [class*="ml-auto"] {
+    flex-shrink: 0;
+  }
+  .member-dashboard main {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding-left: 0.75rem !important;
+    padding-right: 0.75rem !important;
+  }
+  .member-dashboard main > div:first-child {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-left: 0 !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+  }
+  .member-dashboard main > div:first-child > div {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+  .member-dashboard main > div:first-child > div:first-child {
+    align-items: center !important;
+  }
+  .member-dashboard main > div:first-child > div:first-child > div:last-child {
+    min-width: 0 !important;
+  }
+  .member-dashboard main > div:first-child > div:last-child {
+    width: 100% !important;
+  }
+  .member-dashboard main > div:first-child > div:last-child > button {
+    width: min(100%, 220px) !important;
+  }
+  .member-dashboard main [class*="grid"] {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+  .member-dashboard main [class*="rounded-2xl"],
+  .member-dashboard main [class*="rounded-xl"] {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+}
+@media (max-width: 479px) {
+  .member-dashboard main [class*="grid"] {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  .member-dashboard main [class*="xl:grid-cols"],
+  .member-dashboard main [class*="lg:grid-cols"],
+  .member-dashboard main [class*="sm:grid-cols"] {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+}
+  </style></head><body>
   <header><h1>${n.name}</h1><p>${n.email} · ${n.phone} · ${n.location}</p><p style="color:#fff;margin-top:14px;font-size:13px;letter-spacing:1px">OFFICIAL PAYMENT RECEIPT</p></header>
   <div class="grid">
     <div><h2>Billed to</h2><p><strong>${(r==null?void 0:r.fullName)??"Member"}</strong><br>${(r==null?void 0:r.membershipId)??""}<br>${(r==null?void 0:r.email)??""}</p></div>
