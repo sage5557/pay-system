@@ -10,6 +10,36 @@
 }
 
 @media (max-width: 767px) {
+  .member-dashboard,
+  .member-dashboard > div,
+  .member-dashboard main,
+  .member-dashboard section,
+  .member-dashboard article {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .member-dashboard header {
+    height: 64px;
+    gap: 0.5rem;
+    padding-left: max(0.75rem, env(safe-area-inset-left));
+    padding-right: max(0.75rem, env(safe-area-inset-right));
+  }
+
+  .member-dashboard header button {
+    min-height: 44px;
+  }
+
+  .member-dashboard main {
+    width: 100%;
+    max-width: 100%;
+    padding: 1rem 0.75rem 1.5rem;
+  }
+
+  .member-dashboard main > div:first-child {
+    margin-bottom: 1rem;
+  }
+
   .member-dashboard main :is(
     h1, h2, h3, h4, h5, h6, p, li, label, td, th, dt, dd,
     a:not([class*="truncate"]),
@@ -19,13 +49,60 @@
     min-width: 0 !important;
   }
 
+  .member-dashboard main [class*="flex-row"] {
+    flex-wrap: wrap;
+  }
+
   .member-dashboard main .grid[class~="sm:grid-cols-2"][class~="xl:grid-cols-4"] {
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  .member-dashboard main [class*="rounded-2xl"][class*="border"] {
+    max-width: 100%;
+  }
+
+  .member-dashboard main table {
+    table-layout: auto;
+  }
+
+  .member-dashboard main .overflow-x-auto,
+  .member-dashboard main [role="region"][aria-label="Data table"] {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    overscroll-behavior-inline: contain;
   }
 }
 
 @media (max-width: 479px) {
+  .member-dashboard header {
+    height: 60px;
+  }
+
+  .member-dashboard main {
+    padding: 0.875rem 0.625rem 1.25rem;
+  }
+
   .member-dashboard main .grid[class~="sm:grid-cols-2"][class~="xl:grid-cols-4"] {
     grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  .member-dashboard main .grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  .member-dashboard main [class*="xl:grid-cols"],
+  .member-dashboard main [class*="lg:grid-cols"] {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  .member-dashboard main [class*="rounded-2xl"] {
+    padding: 0.75rem !important;
+  }
+
+  .member-dashboard main [class*="px-4"],
+  .member-dashboard main [class*="px-6"] {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
   }
 }
