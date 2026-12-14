@@ -293,3 +293,167 @@
     padding: 0.75rem !important;
   }
 }
+
+
+/* Member dashboard mobile layout refinement — scoped to member accounts only. */
+.member-dashboard,
+.member-dashboard > div,
+.member-dashboard main,
+.member-dashboard main > *,
+.member-dashboard main section,
+.member-dashboard main article,
+.member-dashboard main form,
+.member-dashboard main [class*="grid"],
+.member-dashboard main [class*="flex"] {
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+@media (max-width: 1023px) {
+  .member-dashboard {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+  }
+
+  .member-dashboard > div {
+    width: 100%;
+    max-width: 100%;
+    padding-left: 0 !important;
+  }
+
+  .member-dashboard header {
+    display: flex;
+    min-height: 60px;
+    height: auto;
+    gap: 0.5rem;
+    padding: 0.5rem 0.75rem;
+  }
+
+  .member-dashboard header > button:first-child {
+    flex: 0 0 44px;
+    width: 44px;
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .member-dashboard header > div:last-child {
+    min-width: 0;
+    max-width: calc(100% - 52px);
+  }
+
+  .member-dashboard main {
+    width: 100%;
+    max-width: 100%;
+    padding: 1rem 0.875rem 1.5rem;
+  }
+
+  .member-dashboard main,
+  .member-dashboard main * {
+    writing-mode: horizontal-tb;
+  }
+
+  .member-dashboard main :is(h1,h2,h3,h4,h5,h6,p,li,label,dt,dd,a,button,span,td,th) {
+    min-width: 0;
+    max-width: 100%;
+    overflow-wrap: break-word;
+    word-break: normal;
+  }
+
+  .member-dashboard main [class*="grid-cols-"] {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  .member-dashboard main [class*="col-span-"] {
+    grid-column: auto / span 1 !important;
+  }
+
+  .member-dashboard main [class*="overflow-x-auto"],
+  .member-dashboard main [role="region"][aria-label*="table" i] {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-x: contain;
+  }
+
+  .member-dashboard main table {
+    width: max-content;
+    min-width: 100%;
+    max-width: none;
+    table-layout: auto;
+  }
+
+  .member-dashboard main input,
+  .member-dashboard main select,
+  .member-dashboard main textarea {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    font-size: 16px;
+  }
+
+  .member-dashboard main button,
+  .member-dashboard main a[role="button"] {
+    min-height: 40px;
+    max-width: 100%;
+  }
+
+  .member-dashboard main img,
+  .member-dashboard main svg {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 639px) {
+  .member-dashboard header {
+    min-height: 58px;
+    padding-inline: 0.625rem;
+  }
+
+  .member-dashboard main {
+    padding: 0.875rem 0.625rem 1.25rem;
+  }
+
+  .member-dashboard main [class*="grid-cols-"],
+  .member-dashboard main [class*="grid-cols-"] > * {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  .member-dashboard main [class*="col-span-"] {
+    grid-column: 1 / -1 !important;
+  }
+
+  .member-dashboard main [class*="rounded-2xl"],
+  .member-dashboard main [class*="rounded-xl"] {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .member-dashboard main [class*="flex-row"] {
+    flex-wrap: wrap;
+  }
+
+  .member-dashboard main [class*="justify-between"] {
+    row-gap: 0.625rem;
+  }
+
+  .member-dashboard main [class*="text-4xl"],
+  .member-dashboard main [class*="text-3xl"],
+  .member-dashboard main [class*="text-2xl"] {
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+  }
+
+  .member-dashboard main [class*="tabular-nums"],
+  .member-dashboard main [class*="text-stat"] {
+    white-space: nowrap;
+  }
+
+  .member-dashboard main button,
+  .member-dashboard main a[role="button"] {
+    min-height: 44px;
+  }
+}
